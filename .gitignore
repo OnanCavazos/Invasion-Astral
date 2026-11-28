@@ -1,0 +1,16 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.plastic/
+.utmp/
+.vs/
+*.csproj
+*.sln
+*.apk
+*.aab
+*.rar
+*_BurstDebugInformation_DoNotShip/

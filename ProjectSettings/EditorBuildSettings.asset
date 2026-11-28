@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/Menu Principal.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Escenas/Nivel 1.unity
+    guid: 91bdd5b4bcdd4504da5265df8dafc720
+  - enabled: 0
+    path: Assets/Escenas/Nivel 2.unity
+    guid: dbdf9079ad89c704e95f9d8425ea20aa
+  - enabled: 0
+    path: Assets/Escenas/Nivel 3.unity
+    guid: 1cd1a108f3988954197a814a97303a9c
+  - enabled: 0
+    path: Assets/Escenas/Nivel 4.unity
+    guid: e4b564635e14d7441bb1de9b7cce7a09
+  - enabled: 0
+    path: Assets/Escenas/Nivel 5.unity
+    guid: 810f8f0b34a36f0419b76f5660738bec
+  - enabled: 1
+    path: Assets/Escenas/Menu Principal.unity
+    guid: 7682bdc0dcb566d45b20168c7dc7febc
+  - enabled: 1
+    path: Assets/Escenas/Nivel 1 AR.unity
+    guid: ac18587dab0acbf439f7b822586a49d0
+  - enabled: 1
+    path: Assets/Escenas/Nivel 2 AR.unity
+    guid: 4a8260e725603b84cbce938e956bb19c
+  - enabled: 1
+    path: Assets/Escenas/Nivel 3 AR.unity
+    guid: 222c41866c4c1a3428e6f76782029972
+  - enabled: 1
+    path: Assets/Escenas/Nivel 4 AR.unity
+    guid: c5fcb881f27b6be46bc0baf44bff7586
+  - enabled: 1
+    path: Assets/Escenas/Nivel 5 AR.unity
+    guid: 184b5c5d7a8266a49ac62cfd55487e96
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: e784ba36eb2c9b441be040c10a42c7fd, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 90fa8fae8ae41da47bf4cf05032ba5f9, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 8e028748b1fec704da5e4388a4edcb2a, type: 2}
+  m_UseUCBPForAssetBundles: 0
